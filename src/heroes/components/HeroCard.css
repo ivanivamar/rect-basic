@@ -1,0 +1,98 @@
+.hero-card {
+    height: 100%;
+    padding: 28px;
+    border: 1px solid #e9e9e2;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 8px 30px rgb(35 51 45 / 4%);
+}
+
+.hero-avatar {
+    display: grid;
+    width: 76px;
+    height: 76px;
+    margin-bottom: 30px;
+    place-items: center;
+    border-radius: 22px;
+    font-size: 32px;
+    font-weight: 750;
+}
+
+.hero-avatar--sun {
+    background: #f9ead4;
+    color: #a76b30;
+}
+
+.hero-avatar--sky {
+    background: #e2edf0;
+    color: #4a7888;
+}
+
+.hero-avatar--earth {
+    background: #e8eadc;
+    color: #6a7851;
+}
+
+.card-label {
+    margin: 0 0 8px;
+    color: #667c6d;
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.hero-card h2 {
+    margin: 0;
+    color: #23332d;
+    font-size: 25px;
+    letter-spacing: -0.03em;
+}
+
+.hero-power {
+    margin: 8px 0 28px;
+    color: #78837a;
+    font-size: 14px;
+}
+
+.detail-button {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0 0;
+    border: 0;
+    border-top: 1px solid #efefea;
+    background: transparent;
+    color: #315746;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.detail-button:hover {
+    color: #609275;
+}
+
+.hero-delete {
+    margin-top: 16px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #a13030;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.hero-delete:hover {
+    text-decoration: underline;
+}
+
+.detail-button:focus-visible,
+.hero-delete:focus-visible {
+    outline: 2px solid #315746;
+    outline-offset: 4px;
+}
